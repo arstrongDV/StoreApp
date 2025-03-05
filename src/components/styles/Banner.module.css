@@ -1,0 +1,83 @@
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #161616;
+    margin: 20px;
+    padding: 10px;
+    overflow: hidden;
+    position: relative;
+    color: white;
+    min-height: 450px;
+}
+
+.left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    margin-left: 60px;
+}
+
+.left p {
+    font-size: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+.left span {
+    color: #007bff; 
+}
+
+/* CTA Button */
+.more {
+    background-color: #0073e6;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: fit-content;
+}
+
+.more:hover {
+    background-color: #005bb5;
+    transform: scale(1.05);
+}
+
+/* Right Section with Background Image */
+.right {
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    min-height: 450px;
+}
+
+/* Discount Text */
+.discount {
+    font-size: 32px;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: #ffcc00;
+}
+
+.discount span {
+    font-size: 40px;
+    color: #ff5733;
+}
+
+

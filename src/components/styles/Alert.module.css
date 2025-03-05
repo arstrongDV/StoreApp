@@ -1,0 +1,13 @@
+.alert{
+    position: fixed;
+    color: #ffffff;
+    background-color: #3b75b7;
+    justify-content: center;
+    align-items: center;
+    justify-content: flex-end;
+    width: 400px;
+    padding: 40px;
+    font-size: 20px;
+    height: 60px;
+    z-index: 100;
+}

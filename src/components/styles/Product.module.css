@@ -1,0 +1,238 @@
+.product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e1e, #292929);
+    color: white;
+    padding: 50px;
+    border-radius: 16px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    max-width: 900px;
+    margin: 40px auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Image Section */
+.images {
+    display: grid;
+    grid-template-columns: 1fr 80px;
+    gap: 20px;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Main Image */
+.images div:first-child {
+    width: 100%;
+    height: 450px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+}
+
+/* Small Images */
+.image {
+    width: 80px;
+    height: 80px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.imageActive {
+    width: 80px;
+    height: 80px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    border: solid 3px #125ccc;
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.image:hover {
+    transform: scale(1.1);
+    opacity: 0.85;
+}
+
+/* Product Info */
+.info {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 26px;
+    font-weight: bold;
+    color: #00ccff;
+    margin-bottom: 20px;
+}
+
+/* Colors & Sizes */
+.color,
+.sizes {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.list {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+.size {
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: solid 3px #0073e6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    border: 2px solid transparent;
+}
+
+.sizeActive{
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: #0073e6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    border: 2px solid transparent;
+}
+
+.size:hover {
+    background: #005bb58a;
+    transform: scale(1.1);
+    border: 2px solid white;
+}
+
+/* Description */
+.description {
+    font-size: 16px;
+    text-align: center;
+    color: #bbb;
+    margin-top: 15px;
+    max-width: 700px;
+}
+
+/* Action Buttons */
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.add,
+.favourite,
+.addDisable {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    min-width: 160px;
+}
+
+.addDisable{
+    background: linear-gradient(45deg, #676767, #5f5e5e);
+    color: white;
+}
+
+.add {
+    background: linear-gradient(45deg, #ff9c00, #ff6a00);
+    color: white;
+}
+
+.add:hover {
+    background: linear-gradient(45deg, #ff7b00, #e05a00);
+    transform: scale(1.1);
+}
+
+.favourite {
+    background: linear-gradient(45deg, #ff4b4b, #ff1a1a);
+    color: white;
+}
+
+.favourite:hover {
+    background: linear-gradient(45deg, #e03a3a, #cc1212);
+    transform: scale(1.1);
+}
+
+.bottom {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.purchased {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.bottom a {
+    color: #00ccff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.bottom a:hover {
+    color: #0088cc;
+    text-decoration: underline;
+}
+
+.alart{
+    display: flex;
+    margin: 15px;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: #88f483;
+}
+
+.liked {
+    color: #aaa;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end; /* Align to the right */
+    width: 100%; /* Ensures it takes full width */
+    font-size: 20px;
+    color: #fff;
+}
+
+.heart{
+    width: 30px;
+}
+
+.countLike{
+    margin-left: 10px;
+}
